@@ -1,5 +1,42 @@
 [
   {
+    "id": "game-and-joker-info-between-the-boards",
+    "date": "2026-12-04",
+    "releasedAt": "2026-12-04T20:25:04Z",
+    "title": "See the game and joker count between the boards",
+    "category": "Design",
+    "summary": "The center of an OFC table names the game and tells you whether the deck has no jokers, one joker or two. At Dealer’s Choice tables, the name updates when the caller picks the game.",
+    "notes": [
+      "Your board and your opponents’ boards keep their positions as you reveal, place and set cards.",
+      "Escalator shows its multiplier beside the joker count. Connected spades glow on the boards, so you can see which cards make up the run.",
+      "Tap the center of the table to see the full rules."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "player-support-and-blocking",
+    "date": "2026-12-04",
+    "releasedAt": "2026-12-04T20:21:55Z",
+    "title": "Player support and blocking",
+    "category": "Fixes",
+    "summary": "The report buttons have been removed from chat and profiles. Older report links now open Help and support.",
+    "notes": ["You can still block a player."],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "larger-river-preview-and-wider-pips",
+    "date": "2026-12-04",
+    "releasedAt": "2026-12-04T19:41:01Z",
+    "title": "See more of the river peel",
+    "category": "Design",
+    "summary": "Suit pips sit closer to the edges of the card when you peel it. The larger preview makes it easier to follow the three cards your opponent is sweating on D5.",
+    "notes": [],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
     "id": "live-river-peels-and-undo-review",
     "date": "2026-12-04",
     "releasedAt": "2026-12-04T19:06:29Z",
