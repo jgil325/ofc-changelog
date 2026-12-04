@@ -1,5 +1,191 @@
 [
   {
+    "id": "live-river-peels-and-undo-review",
+    "date": "2026-12-04",
+    "releasedAt": "2026-12-04T19:06:29Z",
+    "title": "Watch the river peel and see the set under review",
+    "category": "Gameplay",
+    "summary": "On D5, watch your opponent lift a corner, pull it back, switch cards or turn one over. When they request an undo, you can see exactly what they set.",
+    "notes": [
+      "While sweating your own river, tap the board name to switch between boards. Your unturned cards stay face down.",
+      "The live preview works in either position. In Badeucey Escalator, the out-of-position peel stays private because the discard can give away a forced bust.",
+      "The undo request groups the submitted cards by top, middle and bottom row and shows the discard when there is one."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "bdp-badugi-rows-and-joker-tables",
+    "date": "2026-12-04",
+    "releasedAt": "2026-12-04T18:43:27Z",
+    "title": "Spot the Badugi row and joker tables",
+    "category": "Design",
+    "summary": "BDP marks the three-card top row BADUGI with an amber outline. The middle row reads 2–7 LOW, including when BDP is called at a Dealer’s Choice table.",
+    "notes": [
+      "A purple badge shows whether a table uses one or two jokers. Look for it in the header, Play list, table switcher and browser sidebar at OFC and Taiwanese tables."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "name-your-table",
+    "date": "2026-12-03",
+    "releasedAt": "2026-12-03T08:44:19Z",
+    "title": "Give your table a name",
+    "category": "Gameplay",
+    "summary": "Hosts can name an OFC, Taiwanese or Fantasyland table when they create it. The name appears in invitations, on Play and at the table.",
+    "notes": [
+      "Open the table menu to rename an existing table or clear its name. Everyone at the table sees the change."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "cribbage-fantasyland-and-game-presets",
+    "date": "2026-12-01",
+    "releasedAt": "2026-12-01T21:02:47Z",
+    "title": "Two ways into Cribbage Fantasyland",
+    "category": "Gameplay",
+    "summary": "On a legal Cribbage board, kings or better on top or a 20-point middle earns Fantasyland. Score 24 in the middle for a further award.",
+    "notes": [
+      "Top and middle awards stack. A pair of kings and a 24-point middle earn 16 cards in Super. You can see your middle’s running points as you place cards.",
+      "New tables offer High and two Dealer’s Choice presets. They preserve your seat count, jokers and timers. Heads-up tables start with the button holding through Fantasyland.",
+      "Play and the Friends button show how many friend requests are waiting.",
+      "Browser players also get the fifth-street rewind and the larger Taiwanese tray and showdown breakdown."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "taiwanese-tray-and-showdown",
+    "date": "2026-11-30",
+    "releasedAt": "2026-12-01T01:05:01Z",
+    "title": "More room for all seven Taiwanese cards",
+    "category": "Gameplay",
+    "summary": "The Taiwanese tray spans the table. You can take a card back out of a full row, and Reveal and Set stay in the same spot.",
+    "notes": [
+      "Saved placements survive a lost connection. If two devices change the same layout, you can choose which one to keep.",
+      "At showdown, see Board A, Board B and Home Run points together. Open Details for each opponent or tap the larger Next hand button."
+    ],
+    "channels": ["beta", "production"],
+    "updateGroups": 11
+  },
+  {
+    "id": "rewind-a-fifth-street-set",
+    "date": "2026-11-27",
+    "releasedAt": "2026-11-27T20:24:28Z",
+    "title": "Ask to rewind a fifth-street set",
+    "category": "Gameplay",
+    "summary": "You can request an undo on D5, even after showdown. If every opponent agrees, the table returns to just before the set you chose.",
+    "notes": [
+      "Later sets and showdown points roll back together. The original deal and deadlines still apply."
+    ],
+    "channels": ["beta", "production"],
+    "updateGroups": 11
+  },
+  {
+    "id": "earned-fantasyland-in-gifted-series",
+    "date": "2026-11-26",
+    "releasedAt": "2026-11-26T20:30:01Z",
+    "title": "Keep the Fantasyland you earn in a gifted series",
+    "category": "Gameplay",
+    "summary": "A gifted series continues through any Fantasyland entries or repeats you earn, even on the last scheduled hand.",
+    "notes": [
+      "From Fantasyland you can watch opponents place their public streets as the hand unfolds."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "hold-the-dealers-choice-button",
+    "date": "2026-11-26",
+    "releasedAt": "2026-11-26T20:10:59Z",
+    "title": "Keep the Dealer’s Choice button through Fantasyland",
+    "category": "Fixes",
+    "summary": "At tables set to Holds in FL, the button stays put when anyone earns Fantasyland, including an opponent of the caller.",
+    "notes": [
+      "The button moves one seat when it is time to pick the next game."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 0
+  },
+  {
+    "id": "fantasyland-series-invite-links",
+    "date": "2026-11-25",
+    "releasedAt": "2026-11-26T01:25:38Z",
+    "title": "Invite someone to Fantasyland with a link",
+    "category": "Gameplay",
+    "summary": "Share a link from New table to fill the other seat in a Fantasyland series. The recipient can see the game and each player’s starting hands before joining.",
+    "notes": ["You can still send a private invitation directly to a friend."],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "choose-fantasyland-starts",
+    "date": "2026-11-25",
+    "releasedAt": "2026-11-26T01:02:14Z",
+    "title": "Choose Fantasyland starts for each seat",
+    "category": "Gameplay",
+    "summary": "From New table, choose the OFC game and give either player up to ten Fantasyland starts.",
+    "notes": [
+      "Both players can start in Fantasyland on the same deal. The invitation shows the count for each seat."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "gift-a-friend-fantasyland",
+    "date": "2026-11-25",
+    "releasedAt": "2026-11-26T00:48:16Z",
+    "title": "Give a friend a run in Fantasyland",
+    "category": "Gameplay",
+    "summary": "Invite a friend to a private, untimed heads-up table and give them one to ten hands starting in Fantasyland.",
+    "notes": [
+      "Follow the series hand by hand. The scored results are still available after you finish."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "find-pending-undo-requests",
+    "date": "2026-11-24",
+    "releasedAt": "2026-11-24T19:26:12Z",
+    "title": "Find pending undo requests on Play",
+    "category": "Fixes",
+    "summary": "Play shows when an opponent is waiting on your undo decision. If you dismiss the request, reopen it from the table menu.",
+    "notes": [
+      "Declined and expired requests close automatically. A set can no longer roll back once a Fantasyland prop has shown new cards."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "live-chat-and-action-badges",
+    "date": "2026-11-24",
+    "releasedAt": "2026-11-24T18:16:49Z",
+    "title": "See new chat and turns as they happen",
+    "category": "Gameplay",
+    "summary": "With the app open, new table messages and your action badge update as soon as the table changes.",
+    "notes": [
+      "If the connection drops, the app checks for missed updates when you reconnect."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
+    "id": "winning-five-in-fantasyland-props",
+    "date": "2026-11-23",
+    "releasedAt": "2026-11-23T20:59:12Z",
+    "title": "See the five cards behind a Fantasyland prop",
+    "category": "Fixes",
+    "summary": "When a Fantasyland prop is announced, opponents can see the original five cards that won it.",
+    "notes": [
+      "With one Fantasyland board, the announcement waits for the last natural set. With multiple Fantasyland boards, it waits for showdown."
+    ],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 0
+  },
+  {
     "id": "play-ofc-in-your-browser",
     "date": "2026-11-22",
     "releasedAt": "2026-11-22T19:25:17Z",
@@ -15,6 +201,57 @@
     },
     "channels": ["web"],
     "updateGroups": 0
+  },
+  {
+    "id": "explore-your-point-history",
+    "date": "2026-11-21",
+    "releasedAt": "2026-11-21T05:50:18Z",
+    "title": "Trace your points hand by hand",
+    "category": "Gameplay",
+    "summary": "Drag across the points chart in table or account stats. Switch between your last 30 hands, last 100 and full history.",
+    "notes": [
+      "Stats also show wins, losses, ties, your best and worst hands, and average points per hand."
+    ],
+    "channels": ["beta", "production"],
+    "updateGroups": 13
+  },
+  {
+    "id": "profile-photos-and-table-chat",
+    "date": "2026-11-19",
+    "releasedAt": "2026-11-19T19:13:55Z",
+    "title": "Profile photos appear when you save",
+    "category": "Gameplay",
+    "summary": "Your new profile photo appears as soon as you save it. Players can still report a photo for review.",
+    "notes": [
+      "Table chat now allows profanity. Player names are still screened, and chat still blocks threats and sexual content."
+    ],
+    "channels": ["beta", "production"],
+    "updateGroups": 8
+  },
+  {
+    "id": "sign-in-on-older-android",
+    "date": "2026-11-18",
+    "releasedAt": "2026-11-18T23:17:12Z",
+    "title": "Sign in on older Android builds",
+    "category": "Fixes",
+    "summary": "Get started opens the sign-in screen again on affected Android builds. Google sign-in can use the phone’s browser and return you to OFC.",
+    "notes": [],
+    "channels": ["beta", "production"],
+    "updateGroups": 3
+  },
+  {
+    "id": "scooped-showdown-and-peel-rumble",
+    "date": "2026-11-18",
+    "releasedAt": "2026-11-18T22:26:13Z",
+    "title": "See when you get scooped",
+    "category": "Gameplay",
+    "summary": "Lose every comparison or foul against a legal board and a red SCOOPED! appears at showdown.",
+    "notes": [
+      "At a three-player table, a scoop against one opponent plays on the losing board. If both opponents scoop you, the reveal fills the screen.",
+      "With haptics on, holding a peel keeps the phone rumbling. The farther you lift the corner, the stronger and faster it feels."
+    ],
+    "channels": ["beta", "production"],
+    "updateGroups": 8
   },
   {
     "id": "scoop-hold-and-return",
