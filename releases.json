@@ -1,5 +1,16 @@
 [
   {
+    "id": "fantasyland-card-counts",
+    "date": "2026-12-05",
+    "releasedAt": "2026-12-05T20:03:23Z",
+    "title": "See how many cards each player gets in Fantasyland",
+    "category": "Gameplay",
+    "summary": "Each player’s seat now shows their Fantasyland deal size, from 14 to 17 cards. You can see the count before they reveal and after they set, while their board stays face down.",
+    "notes": [],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
     "id": "game-and-joker-info-between-the-boards",
     "date": "2026-12-04",
     "releasedAt": "2026-12-04T20:25:04Z",
