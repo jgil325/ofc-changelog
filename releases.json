@@ -1,5 +1,16 @@
 [
   {
+    "id": "your-board-first-in-the-river-card-sweat",
+    "date": "2026-12-08",
+    "releasedAt": "2026-12-08T15:43:07Z",
+    "title": "See your board first in the river card sweat",
+    "category": "Fixes",
+    "summary": "Hold a river card to open the full-screen squeeze with your board in the top left. Tap the board label to cycle through your opponents’ boards.",
+    "notes": [],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
     "id": "fantasyland-card-counts",
     "date": "2026-12-05",
     "releasedAt": "2026-12-05T20:03:23Z",
