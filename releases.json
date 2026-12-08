@@ -1,5 +1,16 @@
 [
   {
+    "id": "dim-escalator-until-spades-are-visible",
+    "date": "2026-12-08",
+    "releasedAt": "2026-12-08T17:02:59Z",
+    "title": "Dim Escalator until a spade is visible",
+    "category": "Fixes",
+    "summary": "The Escalator label is dim at the start of a hand. It lights up when a spade is visible, even if the multiplier is still ×1.",
+    "notes": [],
+    "channels": ["beta", "production"],
+    "updateGroups": 11
+  },
+  {
     "id": "escalator-keeps-fantasyland-spades-private",
     "date": "2026-12-08",
     "releasedAt": "2026-12-08T16:51:30Z",
