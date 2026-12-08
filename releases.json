@@ -1,5 +1,18 @@
 [
   {
+    "id": "scroll-the-whole-table-at-high-browser-zoom",
+    "date": "2026-12-08",
+    "releasedAt": "2026-12-08T19:03:15Z",
+    "title": "Scroll the whole table at high browser zoom",
+    "category": "Fixes",
+    "summary": "On a short browser window, scroll from the opponents’ boards through your own board, draw and controls.",
+    "notes": [
+      "At very narrow widths, two opponents’ boards stack so each stays in view as you scroll."
+    ],
+    "channels": ["web"],
+    "updateGroups": 0
+  },
+  {
     "id": "browser-zoom-enlarges-the-boards",
     "date": "2026-12-08",
     "releasedAt": "2026-12-08T18:14:19Z",
