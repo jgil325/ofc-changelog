@@ -1,5 +1,18 @@
 [
   {
+    "id": "browser-zoom-enlarges-the-boards",
+    "date": "2026-12-08",
+    "releasedAt": "2026-12-08T18:14:19Z",
+    "title": "Zoom in for bigger boards on the web",
+    "category": "Fixes",
+    "summary": "Browser zoom now enlarges the boards. Scroll between them while keeping your draw and controls in view.",
+    "notes": [
+      "The left table list folds away first. Chat stays beside the boards until it moves into the table’s chat button."
+    ],
+    "channels": ["web"],
+    "updateGroups": 0
+  },
+  {
     "id": "dim-escalator-until-spades-are-visible",
     "date": "2026-12-08",
     "releasedAt": "2026-12-08T17:02:59Z",
@@ -7,7 +20,7 @@
     "category": "Fixes",
     "summary": "The Escalator label is dim at the start of a hand. It lights up when a spade is visible, even if the multiplier is still ×1.",
     "notes": [],
-    "channels": ["beta", "production"],
+    "channels": ["beta", "production", "web"],
     "updateGroups": 11
   },
   {
