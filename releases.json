@@ -1,5 +1,16 @@
 [
   {
+    "id": "escalator-keeps-fantasyland-spades-private",
+    "date": "2026-12-08",
+    "releasedAt": "2026-12-08T16:51:30Z",
+    "title": "Keep Fantasyland spades private in Escalator",
+    "category": "Fixes",
+    "summary": "The Escalator multiplier and glowing spades update after your opponents’ Fantasyland boards turn face up. Your own Fantasyland draft still updates your preview.",
+    "notes": [],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 11
+  },
+  {
     "id": "your-board-first-in-the-river-card-sweat",
     "date": "2026-12-08",
     "releasedAt": "2026-12-08T15:43:07Z",
