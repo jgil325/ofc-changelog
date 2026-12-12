@@ -1,5 +1,16 @@
 [
   {
+    "id": "larger-board-at-three-handed-tables",
+    "date": "2026-12-12",
+    "releasedAt": "2026-12-12T19:03:33Z",
+    "title": "A larger board at three-handed tables",
+    "category": "Fixes",
+    "summary": "Your cards have more room at three-handed OFC tables. In High, your board can match the heads-up size while both opponents and the Fantasyland tray stay visible.",
+    "notes": [],
+    "channels": ["beta", "production"],
+    "updateGroups": 11
+  },
+  {
     "id": "scroll-the-whole-table-at-high-browser-zoom",
     "date": "2026-12-08",
     "releasedAt": "2026-12-08T19:03:15Z",
