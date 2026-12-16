@@ -1,5 +1,16 @@
 [
   {
+    "id": "private-early-river-squeezes",
+    "date": "2026-12-15",
+    "releasedAt": "2026-12-16T00:58:35Z",
+    "title": "Early river squeezes stay private",
+    "category": "Fixes",
+    "summary": "If you squeeze your river cards early, opponents can’t see the peel or the cards you turn over until it’s your turn.",
+    "notes": [],
+    "channels": ["beta", "production", "web"],
+    "updateGroups": 0
+  },
+  {
     "id": "larger-board-at-three-handed-tables",
     "date": "2026-12-12",
     "releasedAt": "2026-12-12T19:03:33Z",
