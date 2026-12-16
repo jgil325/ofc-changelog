@@ -1,5 +1,23 @@
 [
   {
+    "id": "hand-stats-and-fantasyland-chops",
+    "date": "2026-12-15",
+    "releasedAt": "2026-12-16T01:23:17Z",
+    "title": "Compare natural and Fantasyland hands",
+    "category": "Gameplay",
+    "summary": "Your points graph is still at the top of History & stats. Scroll down to compare natural and Fantasyland hands by player or game.",
+    "notes": [
+      "See net points and royalties per hand, Fantasyland entries and repeats, fouls, scoops, award sizes, row rankings and Dealer’s Choice picks.",
+      "Peeled cards stay face up. When you tap Set, your cards stay in place while the table confirms the move.",
+      "The “Undo accepted” message appears once. With early viewing off, the player who approved the undo waits for their turn to peel.",
+      "A number beside Back shows how many tables need your move. In Play, turn highlights flicker less and matches stay in order as opponents place cards.",
+      "You can now change “Chop equal Fantasylands” in the table menu. If everyone agrees, the change takes effect next hand. Results show when a chop cancels the awards.",
+      "To report or block an opponent, open the table menu and choose their name."
+    ],
+    "channels": ["beta", "production"],
+    "updateGroups": 11
+  },
+  {
     "id": "private-early-river-squeezes",
     "date": "2026-12-15",
     "releasedAt": "2026-12-16T00:58:35Z",
