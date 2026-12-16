@@ -1,5 +1,19 @@
 [
   {
+    "id": "play-refresh-and-turn-badges",
+    "date": "2026-12-15",
+    "releasedAt": "2026-12-16T03:19:13Z",
+    "title": "See which other games need your turn",
+    "category": "Gameplay",
+    "summary": "The number beside Back now counts only other games waiting for you. If it’s your turn only at the table you’re viewing, the number disappears.",
+    "notes": [
+      "Swipe left on a game in Play to reveal Pin or Unpin. The button follows your finger and slides away as you swipe back.",
+      "Play uses less data when your games haven’t changed. Long stats histories load faster, and arranging cards with jokers takes less work on your phone."
+    ],
+    "channels": ["beta", "production"],
+    "updateGroups": 11
+  },
+  {
     "id": "pin-games-on-play",
     "date": "2026-12-15",
     "releasedAt": "2026-12-16T02:42:56Z",
