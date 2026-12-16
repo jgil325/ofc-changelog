@@ -1,5 +1,19 @@
 [
   {
+    "id": "pin-games-on-play",
+    "date": "2026-12-15",
+    "releasedAt": "2026-12-16T02:42:56Z",
+    "title": "Pin games to the top of Play",
+    "category": "Gameplay",
+    "summary": "Swipe left on a game and tap Pin, or press and hold the game. It stays at the top of Play even when it’s someone else’s turn.",
+    "notes": [
+      "Your newest pin appears first. Repeat the gesture to unpin a game. Finished games move to Ended automatically.",
+      "Pins are saved for your account on this device."
+    ],
+    "channels": ["beta", "production"],
+    "updateGroups": 11
+  },
+  {
     "id": "hand-stats-and-fantasyland-chops",
     "date": "2026-12-15",
     "releasedAt": "2026-12-16T01:23:17Z",
